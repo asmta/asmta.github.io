@@ -36,8 +36,8 @@ type-2 customers*
 - Lukas Wildberger, Anja Hamscher, Jens Schmitt: *Delay-Optimal FIFO
 Residual Service Curves Under General Arrival Curves*
 
-- Konstantin Avrachenkov, Uri Yechiali: *Equilibrium Queueing Strategies
-in Random Environment*
+- Konstantin Avrachenkov, Uri Yechiali: *Equilibrium Joining Strategies for Queues
+in Two-Phase Random Environment*
 
 - Mattia Tibaldi, Marco Gribaudo:
 *Multi-formalism Modeling for Fast Design Space Exploration in ADAS
